@@ -144,6 +144,40 @@ Experience Time Circle directly in your web browser:
 
 ---
 
+### 🍎 Installation on macOS
+
+#### Quick Install (One-Liner)
+Download the latest prebuilt Apple Silicon (`arm64`) binary (`v1.0.1`) directly from GitHub Releases into `~/.local/bin/time-circle`:
+
+```bash
+mkdir -p ~/.local/bin && \
+curl -fsSL https://github.com/leouofa/time-circle/releases/download/v1.0.1/time-circle -o ~/.local/bin/time-circle && \
+chmod +x ~/.local/bin/time-circle
+```
+
+#### PATH Setup
+Ensure `~/.local/bin` is in your `$PATH` (add to `~/.zshrc` if needed):
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+#### macOS Gatekeeper Note
+If macOS blocks execution of the unnotarized binary, clear the quarantine attribute:
+
+```bash
+xattr -d com.apple.quarantine ~/.local/bin/time-circle
+```
+
+#### Building from Source
+Alternatively, build the release binary from source using Cargo:
+
+```bash
+cargo build --release
+```
+
+---
+
 ### 💻 Local Desktop Build
 
 #### Prerequisites
