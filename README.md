@@ -20,6 +20,8 @@
   <b>Time Circle</b> is a high-performance music theory exploration engine and dynamic backing track synthesizer engineered in pure Rust. Built to run natively on Desktop (macOS, Linux, Windows) and seamlessly in the browser via WebAssembly (Wasm), it unifies harmonic analysis, procedural SoundFont audio synthesis, multi-track rhythm arranging, and AI agent interoperability via the <b>Model Context Protocol (MCP)</b>.
 </p>
 
+![Time Circle](docs/screenshot.png)
+
 </div>
 
 ---
